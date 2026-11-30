@@ -5,7 +5,7 @@ One folder per product, and inside it one folder per variant.
 ```
 designs/
   one/              OOMWOO One robot vacuum
-    stock/          the standard OOMWOO One: Fusion 360 sources, STEP exports
+    fusion360/      the standard OOMWOO One: Fusion 360 sources, STEP exports
     agentic/        AI-generated design experiments, kept for reference - not the design
 ```
 
@@ -18,7 +18,7 @@ piecing changed parts together from several places.
 
 ## Adding a variant
 
-1. Copy `stock/` (or the variant you are starting from) to a new folder named after
+1. Copy `fusion360/` (or the variant you are starting from) to a new folder named after
    your mod, for example `designs/one/cat-rider/`.
 2. Change what you need.
 3. Add a `README.md` saying what changed and why, with a picture if you have one.

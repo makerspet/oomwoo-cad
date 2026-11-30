@@ -4,7 +4,7 @@ An early experiment for OOMWOO One: we tried an agentic CAD pipeline to see how 
 
 This folder is a snapshot of that experiment, shared as-is in the build-in-public spirit of the project.
 
-> **This is not the OOMWOO One design.** It is unreviewed pipeline output from a single revision ("RV02") and has known design errors, listed below. The actual design work lives in [`designs/one/stock/`](../../stock) and [`lib/`](../../../../lib).
+> **This is not the OOMWOO One design.** It is unreviewed pipeline output from a single revision ("RV02") and has known design errors, listed below. The actual design work lives in [`designs/one/fusion360/`](../../fusion360) and [`lib/`](../../../../lib).
 
 <img alt="RV02 closed device, as rendered by the pipeline" src="device_iso.png" width="640" />
 

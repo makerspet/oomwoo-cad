@@ -16,7 +16,8 @@ DIY build instructions [will be posted here](https://makerspet.com/blog/oomwoo-v
 
 ## Repository layout
 
-- [`designs/`](designs) - product designs: one folder per product, one subfolder per variant ([how it is organized](designs/README.md)). [`designs/one/stock/`](designs/one/stock) is the OOMWOO One itself.
+- [`designs/`](designs) - product designs: one folder per product, one subfolder per variant ([how it is organized](designs/README.md)). [`designs/one/fusion360/`](designs/one/fusion360) is the OOMWOO One itself.
+- [Releases](https://github.com/makerspet/oomwoo-cad/releases) - the full Fusion 360 top assembly (`.f3z`) at each milestone; [latest](https://github.com/makerspet/oomwoo-cad/releases/latest)
 - [`lib/`](lib) - off-the-shelf parts, 3D scanned or sourced as STEP
 - [`docs/`](docs) - spec and design references
 

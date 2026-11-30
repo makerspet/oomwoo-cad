@@ -1,0 +1,42 @@
+name: File size
+
+# Fails when a push or pull request adds or changes a file over 50 MiB. GitHub warns at
+# 50 MiB and refuses files over 100 MiB, and every version of a big file stays in the
+# history at full size. Publish big archives (the Fusion 360 top assembly .f3z) as a
+# GitHub Release instead: see designs/one/fusion360/README.md.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  size:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Check added and changed files
+        env:
+          LIMIT_MIB: 50
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -z "$BASE" ] || ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            BASE=$(git hash-object -t tree /dev/null)   # new branch: check every file
+          fi
+          limit=$((LIMIT_MIB * 1024 * 1024))
+          bad=0
+          while IFS= read -r -d '' f; do
+            [ -f "$f" ] || continue
+            size=$(stat -c %s "$f")
+            if [ "$size" -gt "$limit" ]; then
+              echo "::error file=$f::$f is $((size / 1048576)) MiB (limit ${LIMIT_MIB} MiB) - publish it as a GitHub Release asset instead"
+              bad=1
+            fi
+          done < <(git diff -z --name-only --diff-filter=AM "$BASE" HEAD)
+          exit $bad
