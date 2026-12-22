@@ -96,7 +96,7 @@ Printed parts: two wheel carriers and two wheel covers are new. Bought parts:
 
 All STEP files use the coordinates of the top assembly, in mm. The floor is at Z = -5 and the front of the robot is +Y. Rows in `parameters.csv` that say "Bottom Z" use the `Bottom` document, where every Z value is 5 mm lower and the floor is at -10.
 
-**Fusion source:** the `.f3z` is not published yet. It will not be in this folder, because this repository keeps large Fusion archives in releases.
+**Fusion source:** the `.f3z` with the full top assembly is in [this release](https://github.com/mikbalarikan/oomwoo-cad/releases/tag/front-ramp-wheel-modules-2026-12-22) on the contributor's fork. It is not in this folder, because this repository keeps large Fusion archives in releases.
 
 Names that start with `TE` or `te_` are additions by Türkişi Engineering, some in Turkish: *Teker Tasiyici* is the wheel carrier, *Teker Kapagi* the wheel cover, *Somun Plakasi* the nut plate, *Vida* a screw, *Baglanti Elemanlari* the group of M3 screws and *Anahtar Baglantisi* the drop switch mounting. *Basit* means simplified: the M3x8 screws have no thread or hex socket.
 
