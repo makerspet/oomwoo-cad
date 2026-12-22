@@ -1,0 +1,63 @@
+document,parameter,expression,value,unit,value_in_release,meaning
+Top Assembly,smartphone_top_offset,2.5 mm,2.5,mm,1 mm,sets the phone height
+Top Assembly,smartphone_edge_inset,80 mm,80.0,mm,85 mm,sets the phone position in Y
+Top Assembly,lidar_inset,138 mm,138.0,mm,105 mm,LiDAR axis distance from the 350 mm outline
+Top Assembly,te_tasiyici_alt_z,22.5746 mm,22.5746,mm,not present,"carrier underside, on top of Plate"
+Top Assembly,te_yatak_ust_z,31 mm,31.0,mm,not present,upper limit of the outer pin bearing on the gearbox side
+Top Assembly,te_ayak_kalinlik,3 mm,3.0,mm,not present,screw foot thickness
+Top Assembly,te_ayak_vida_cap,3.4 mm,3.4,mm,not present,M3 clearance hole
+Top Assembly,te_kapak_ust_z,69.2 mm,69.2,mm,not present,wheel cover top face
+Top Assembly,te_vida_gomme,0.35 mm,0.35,mm,not present,cover screw head recess
+Top Assembly,te_vida_yuva_cap,6.2 mm,6.2,mm,not present,recess diameter
+Top Assembly,te_kule_havsa,0.55 mm,0.55,mm,not present,countersink on the carrier posts for the screw cone
+Top Assembly,te_vida1_x,121 mm,121.0,mm,not present,"front carrier screw, distance from the centre plane. Same name and value in both documents"
+Top Assembly,te_vida1_y,82.7 mm,82.7,mm,not present,"front carrier screw, Y. Same in both documents"
+Top Assembly,te_vida2_x,126 mm,126.0,mm,not present,"rear carrier screw, distance from the centre plane. Same in both documents"
+Top Assembly,te_vida2_y,46 mm,46.0,mm,not present,"rear carrier screw, distance towards -Y. Same in both documents"
+Top Assembly,te_vida3_x,106.7 mm,106.7,mm,not present,"middle carrier screw, distance from the centre plane. Same in both documents"
+Top Assembly,te_vida3_y,15 mm,15.0,mm,not present,"middle carrier screw, Y. Same in both documents"
+Top Assembly,te_ayak_dis,5 mm,5.0,mm,not present,screw centre to edge of the foot. Same in both documents
+Top Assembly,te_ayak3_dis,4 mm,4.0,mm,not present,screw centre to inner edge of the middle foot. Same in both documents
+Top Assembly,te_kapak_plaka,te_kapak_ust_z - 68 mm,1.2,mm,not present,wheel cover plate thickness
+Top Assembly,te_koni_alt_cap,3.64 mm,3.64,mm,not present,M3 countersink diameter at the cover underside
+Top Assembly,te_kart_kose_x,94.5 mm,94.5,mm,not present,"front inner corner of the carrier, from the centre plane. The main board edge is at 94.0"
+Top Assembly,te_anahtar_havsa_cap,3.6 mm,3.6,mm,not present,M1.6 countersink diameter on the cover
+Top Assembly,te_anahtar_delik_cap,1.7 mm,1.7,mm,not present,"drop switch hole in the cover, from the release"
+Top Assembly,te_anahtar_alt_z,62.2 mm,62.2,mm,not present,"drop switch body underside, measured"
+Top Assembly,te_plaka_kalinlik,2 mm,2.0,mm,not present,tapped steel plate thickness
+Top Assembly,te_plaka_kart_bosluk,0.3 mm,0.3,mm,not present,gap between steel plate and drop switch board
+Top Assembly,te_plaka_dis_cap,1.25 mm,1.25,mm,not present,M1.6 tapping drill diameter
+Bottom,te_lidar_inset,138 mm,138.0,mm,not present,LiDAR axis distance from the 350 mm outline. Keep equal to lidar_inset in Top Assembly
+Bottom,te_tel_y,-43 mm,-43.0,mm,not present,"phone centre, Y"
+Bottom,te_tel_boy,166.9 mm,166.9,mm,not present,phone size in X
+Bottom,te_tel_en,78.1 mm,78.1,mm,not present,phone size in Y
+Bottom,te_tel_bosluk,0.5 mm,0.5,mm,not present,gap around the phone
+Bottom,te_tel_alt_z,59.7 mm,59.7,mm,not present,"phone underside, Bottom Z"
+Bottom,te_tavan_alt_z,64.2 mm,64.2,mm,not present,"enclosure top underside, Bottom Z"
+Bottom,te_raf_giris,5 mm,5.0,mm,not present,how far each ledge reaches under the phone
+Bottom,te_raf_kalinlik,1.5 mm,1.5,mm,not present,ledge thickness
+Bottom,te_raf_boy,160 mm,160.0,mm,not present,ledge length in X
+Bottom,te_yaka_et,2 mm,2.0,mm,not present,collar wall thickness around the phone opening
+Bottom,te_taban_ust_z,17.5746 mm,17.5746,mm,not present,"Plate top face, Bottom Z"
+Bottom,te_tasiyici_bosluk,0.35 mm,0.35,mm,not present,offset between wheel carrier and Spacer
+Bottom,te_insert_cap,4 mm,4.0,mm,not present,hole diameter for M3x5.7 heat-set insert
+Bottom,te_insert_derinlik,6.7 mm,6.7,mm,not present,insert hole depth
+Bottom,te_kapak_cep_bosluk,0.7 mm,0.7,mm,not present,offset around the wheel cover for its pocket in the enclosure top
+Bottom,te_kapak_cep_derinlik,0.6 mm,0.6,mm,not present,depth of that pocket
+Bottom,te_vida1_x,121 mm,121.0,mm,not present,"front carrier screw, distance from the centre plane. Same name and value in both documents"
+Bottom,te_vida1_y,82.7 mm,82.7,mm,not present,"front carrier screw, Y. Same in both documents"
+Bottom,te_vida2_x,126 mm,126.0,mm,not present,"rear carrier screw, distance from the centre plane. Same in both documents"
+Bottom,te_vida2_y,46 mm,46.0,mm,not present,"rear carrier screw, distance towards -Y. Same in both documents"
+Bottom,te_vida3_x,106.7 mm,106.7,mm,not present,"middle carrier screw, distance from the centre plane. Same in both documents"
+Bottom,te_vida3_y,15 mm,15.0,mm,not present,"middle carrier screw, Y. Same in both documents"
+Bottom,te_ayak_dis,5 mm,5.0,mm,not present,screw centre to edge of the foot. Same in both documents
+Bottom,te_ayak3_dis,4 mm,4.0,mm,not present,screw centre to inner edge of the middle foot. Same in both documents
+Bottom,te_taban_r,166.5 mm,166.5,mm,not present,"Plate edge radius, measured from the release"
+Bottom,te_taban_kose_z,12.5951334 mm,12.5951,mm,not present,"upper corner of the release chamfer, Bottom Z, measured"
+Bottom,te_rampa_r,169.3 mm,169.3,mm,not present,ramp front radius: 175 - bumper_travel 5.5 - 0.2
+Bottom,te_rampa_z,16 mm,16.0,mm,not present,"ramp upper edge, Bottom Z (26 mm above the floor)"
+Bottom,te_rampa_alin,0.6 mm,0.6,mm,not present,height of the short vertical edge at the ramp tip
+Bottom,te_rampa_yarim_aci,5.5 deg,5.5,deg,not present,half angle of the filler in front of the caster
+Bottom,te_burun_r,162.65 mm,162.65,mm,not present,"radius of the caster housing front corner, measured"
+Bottom,te_burun_z,6.9 mm,6.9,mm,not present,"where the filler ramp starts, Bottom Z. Set 0.25 mm below the caster housing corner"
+Bottom,te_burun_yuva_r,23.05 mm,23.05,mm,not present,"caster pocket radius, measured from the release"
